@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>بورغدة براهيم - مترشح لعضوية المجلس الأعلى للشباب - ولاية تيارت، بلدية ملاكو</title>
+  <title>بورغدة براهيم - المجلس الأعلى للشباب | تيارت - ملاكو</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <script>
     tailwind.config = {
       theme: {
@@ -16,19 +16,18 @@
             navy: {
               DEFAULT: '#0b1f44',
               dark: '#07142d',
-              light: '#143269'
+              card: '#102957',
             },
             gold: {
-              DEFAULT: '#d4af37',
-              light: '#f3d778',
-              dark: '#a9861d'
-            }
+              DEFAULT: '#eab308',
+              light: '#facc15',
+            },
           },
           fontFamily: {
-            cairo: ['Cairo', 'sans-serif']
-          }
-        }
-      }
+            cairo: ['Cairo', 'sans-serif'],
+          },
+        },
+      },
     };
   </script>
   <style>
@@ -36,254 +35,173 @@
     body { font-family: 'Cairo', sans-serif; }
   </style>
 </head>
-<body class="bg-navy-dark text-white antialiased">
+<body class="bg-navy-dark text-gray-100 min-h-screen">
 
   <!-- الشريط العلوي -->
-  <header class="sticky top-0 z-50 bg-navy/95 backdrop-blur border-b border-gold/30">
-    <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+  <header class="sticky top-0 z-50 bg-navy/95 backdrop-blur border-b border-gold/25">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-3">
-        <div class="w-11 h-11 rounded-full border-2 border-gold bg-white/95 flex items-center justify-center text-navy font-extrabold text-sm shadow">
+        <div class="w-10 h-10 rounded-full bg-gold/15 border border-gold flex items-center justify-center text-gold font-extrabold text-sm">
           م أ ش
         </div>
         <div>
-          <p class="text-xs text-gold-light font-semibold">المجلس الأعلى للشباب</p>
-          <p class="text-base font-extrabold leading-tight">بورغدة براهيم</p>
-          <p class="text-xs text-slate-300">ولاية تيارت • بلدية ملاكو</p>
+          <p class="text-xs text-gold/90">المجلس الأعلى للشباب</p>
+          <h1 class="text-base font-bold text-white leading-tight">بورغدة براهيم</h1>
+          <p class="text-[11px] text-gray-300">ولاية تيارت • بلدية ملاكو</p>
         </div>
       </div>
 
-      <nav class="flex flex-wrap items-center gap-2 text-xs sm:text-sm font-bold">
-        <a href="#word" class="px-3 py-1.5 rounded-full bg-white text-navy hover:bg-gold-light transition">كلمتي</a>
-        <a href="#bio" class="px-3 py-1.5 rounded-full bg-white text-navy hover:bg-gold-light transition">سيرتي</a>
-        <a href="#program" class="px-3 py-1.5 rounded-full bg-white text-navy hover:bg-gold-light transition">البرنامج</a>
-        <a href="#register" class="px-3 py-1.5 rounded-full bg-white text-navy hover:bg-gold-light transition">التسجيل</a>
-        <a href="#dates" class="px-3 py-1.5 rounded-full bg-white text-navy hover:bg-gold-light transition">المواعيد</a>
-        <a href="#support" class="px-4 py-1.5 rounded-full bg-gold text-navy-dark hover:bg-gold-light transition">ادعمني</a>
+      <nav class="flex flex-wrap items-center gap-2 text-xs sm:text-sm">
+        <a href="#kalimati" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-gold hover:text-navy-dark transition">كلمتي</a>
+        <a href="#sirati" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-gold hover:text-navy-dark transition">سيرتي</a>
+        <a href="#program" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-gold hover:text-navy-dark transition">البرنامج</a>
+        <a href="#support" class="px-3 py-1.5 rounded-full bg-gold text-navy-dark font-bold hover:bg-gold-light transition">ادعمني</a>
       </nav>
     </div>
   </header>
 
   <!-- الواجهة الرئيسية -->
-  <section class="relative overflow-hidden bg-gradient-to-b from-navy via-navy-dark to-navy-dark py-12 px-4">
-    <div class="max-w-3xl mx-auto flex flex-col items-center text-center gap-6">
-
-      <!-- إطار الصورة الشخصية -->
-      <div class="w-full max-w-sm rounded-3xl border-4 border-gold bg-navy-light/60 p-4 shadow-2xl">
-        <div class="relative aspect-[3/4] w-full overflow-hidden rounded-2xl border-2 border-gold/70 bg-navy flex flex-col items-center justify-center">
-          <img
-            id="candidatePhoto"
-            src="photo.jpg"
-            alt="بورغدة براهيم"
-            class="w-full h-full object-cover"
-            onerror="this.style.display='none'; document.getElementById('photoFallback').classList.remove('hidden');"
-          />
-          <div id="photoFallback" class="hidden flex-col items-center justify-center gap-3 p-6 text-center">
-            <p class="text-xl font-black text-gold-light">بورغدة براهيم</p>
-            <p class="text-sm font-bold text-white">مترشح لعضوية المجلس الأعلى للشباب عن ولاية تيارت</p>
-            <a href="#register" class="mt-2 inline-block rounded-full bg-gold px-5 py-2 text-sm font-extrabold text-navy-dark">سجل لتصوت</a>
-          </div>
-          <label class="absolute bottom-3 left-1/2 -translate-x-1/2 cursor-pointer rounded-full border border-gold bg-navy/90 px-4 py-1.5 text-xs font-bold text-gold-light hover:bg-navy">
-            تغيير الصورة
-            <input type="file" accept="image/*" class="hidden" onchange="previewPhoto(event)" />
-          </label>
+  <section class="max-w-5xl mx-auto px-4 pt-10 pb-8">
+    <div class="bg-navy border border-gold/30 rounded-3xl p-6 sm:p-8 shadow-2xl flex flex-col md:flex-row items-center gap-8">
+      <div class="w-56 sm:w-64 shrink-0 rounded-2xl overflow-hidden border-2 border-gold shadow-lg bg-navy-card">
+        <img
+          src="IMG_20261231_130920.png"
+          alt="بورغدة براهيم"
+          class="w-full h-72 object-cover object-top"
+          onerror="this.style.display='none'; document.getElementById('photo-fallback').classList.remove('hidden');"
+        />
+        <div id="photo-fallback" class="hidden p-6 text-center space-y-2">
+          <p class="text-gold font-bold">بورغدة براهيم</p>
+          <p class="text-xs text-gray-300">تأكد من وجود <span class="text-gold">IMG_20261231_130920.png</span> في جذر المستودع.</p>
         </div>
       </div>
 
-      <!-- البطاقة التعريفية المطلوبة -->
-      <div class="w-full max-w-xl rounded-[2rem] border-2 border-gold bg-navy/90 px-6 py-5 shadow-xl">
-        <h1 class="text-2xl sm:text-3xl font-black text-white">بورغدة براهيم</h1>
-        <p class="mt-1 text-base sm:text-lg font-extrabold text-gold-light">
-          مترشح لعضوية المجلس الأعلى للشباب عن ولاية تيارت
+      <div class="text-center md:text-right space-y-4 flex-1">
+        <span class="inline-block px-3 py-1 rounded-full bg-gold/15 border border-gold/40 text-gold text-xs font-semibold">
+          ترشح لعضوية المجلس الأعلى للشباب
+        </span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-white">بورغدة براهيم</h2>
+        <p class="text-gray-300 text-base leading-relaxed">
+          مترشح لعضوية المجلس الأعلى للشباب عن ولاية تيارت — بلدية ملاكو. صوت شاب ينقل انشغالات الميدان والجامعة بمسؤولية وواقعية.
         </p>
-      </div>
-
-      <!-- أزرار الدعوة للعمل -->
-      <div class="flex flex-col sm:flex-row items-center justify-center gap-3 w-full max-w-md">
-        <a href="#register" class="w-full sm:w-auto flex-1 rounded-full bg-gold px-7 py-3.5 text-base font-black text-navy-dark shadow-lg hover:bg-gold-light transition">
-          سجّل لتصوت
-        </a>
-        <a href="#word" class="w-full sm:w-auto rounded-full border-2 border-gold bg-navy px-6 py-3.5 text-sm font-bold text-gold-light hover:bg-navy-light transition">
-          اقرأ كلمتي
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- القسم 1: كلمتي -->
-  <section id="word" class="py-14 px-4 bg-navy/60 border-t border-gold/20">
-    <div class="max-w-4xl mx-auto">
-      <div class="flex items-center gap-3 mb-6">
-        <span class="h-8 w-1.5 rounded-full bg-gold"></span>
-        <h2 class="text-2xl sm:text-3xl font-black text-gold-light">كلمتي</h2>
-      </div>
-      <div class="rounded-3xl border border-gold/30 bg-navy-dark/90 p-6 sm:p-8 leading-loose text-slate-100 space-y-4 text-sm sm:text-base">
-        <p>
-          إخوتي وأخواتي شباب ولاية تيارت، وأبناء بلدية ملاكو الأوفياء، أضع بين أيديكم ترشحي لعضوية المجلس الأعلى للشباب إيماناً بأن صوت الشباب يجب أن يكون حاضراً بقوة في صناعة القرار، وبأن طاقاتنا ومبادراتنا قادرة على إحداث أثر حقيقي ومستدام.
-        </p>
-        <p>
-          نطمح إلى تمثيل نزيه ومسؤول يربط انشغالات الشباب المحليين بالمؤسسات الوطنية، ويدعم الكفاءات والطلبة والمبتكرين، ويحول الأفكار إلى مشاريع ملموسة تخدم بلديتنا وولايتنا.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- القسم 2: سيرتي -->
-  <section id="bio" class="py-14 px-4 bg-navy-dark border-t border-gold/20">
-    <div class="max-w-4xl mx-auto">
-      <div class="flex items-center gap-3 mb-6">
-        <span class="h-8 w-1.5 rounded-full bg-gold"></span>
-        <h2 class="text-2xl sm:text-3xl font-black text-gold-light">سيرتي</h2>
-      </div>
-      <div class="grid gap-4">
-        <div class="rounded-2xl border border-gold/30 bg-navy/70 p-5">
-          <h3 class="font-extrabold text-gold-light text-base sm:text-lg">المسار الدراسي والأكاديمي</h3>
-          <ul class="mt-3 space-y-2 text-sm sm:text-base text-slate-100 list-disc list-inside">
-            <li>متحصلة على شهادة البكلوريا في الآداب والفلسفة</li>
-            <li>شهادة ليسانس في القانون الخاص — جامعة ابن خلدون تيارت</li>
-            <li>الإعداد لمذكرة ماستر في قانون الأعمال</li>
-          </ul>
-        </div>
-        <div class="rounded-2xl border border-gold/30 bg-navy/70 p-5">
-          <h3 class="font-extrabold text-gold-light text-base sm:text-lg">المسار الطلابي</h3>
-          <p class="mt-2 text-sm sm:text-base text-slate-100">
-            مناضل في تنظيمات طلابية وعضو المنظمة الوطنية للتضامن الطلابي في الموسم الحالي.
-          </p>
+        <div class="flex flex-wrap justify-center md:justify-start gap-3 pt-2">
+          <a href="#kalimati" class="px-5 py-2.5 rounded-xl border border-gold text-gold font-bold hover:bg-gold/10 transition">
+            اقرأ كلمتي
+          </a>
+          <a href="#support" class="px-5 py-2.5 rounded-xl bg-gold text-navy-dark font-extrabold hover:bg-gold-light transition">
+            سجّل لتصوّت
+          </a>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- القسم 3: البرنامج -->
-  <section id="program" class="py-14 px-4 bg-navy/60 border-t border-gold/20">
-    <div class="max-w-4xl mx-auto">
-      <div class="flex items-center gap-3 mb-6">
-        <span class="h-8 w-1.5 rounded-full bg-gold"></span>
-        <h2 class="text-2xl sm:text-3xl font-black text-gold-light">البرنامج</h2>
-      </div>
-      <div class="grid sm:grid-cols-2 gap-4">
-        <div class="rounded-2xl border border-gold/30 bg-navy-dark p-5">
-          <h3 class="font-extrabold text-white mb-2">دعم الكفاءات والمبادرات</h3>
-          <p class="text-sm text-slate-300">مرافقة الجمعيات الشبانية، الأندية الجامعية، وأصحاب المشاريع الناشئة في بلدية ملاكو وولاية تيارت.</p>
-        </div>
-        <div class="rounded-2xl border border-gold/30 bg-navy-dark p-5">
-          <h3 class="font-extrabold text-white mb-2">التكوين والتشغيل والرقمنة</h3>
-          <p class="text-sm text-slate-300">تنظيم دورات تكوينية قانونية ومهنية ورقمية لتعزيز جاهزية الشباب لسوق العمل.</p>
-        </div>
-        <div class="rounded-2xl border border-gold/30 bg-navy-dark p-5">
-          <h3 class="font-extrabold text-white mb-2">التمثيل والشفافية</h3>
-          <p class="text-sm text-slate-300">نقل انشغالات الشباب دورياً عبر لقاءات مفتوحة وتقارير واضحة حول مخرجات المجلس.</p>
-        </div>
-        <div class="rounded-2xl border border-gold/30 bg-navy-dark p-5">
-          <h3 class="font-extrabold text-white mb-2">العمل التطوعي والبيئة</h3>
-          <p class="text-sm text-slate-300">تشجيع المبادرات التضامنية والبيئية والرياضية لفائدة الأحياء والقرى.</p>
-        </div>
+  <!-- قسم كلمتي -->
+  <section id="kalimati" class="max-w-4xl mx-auto px-4 py-10">
+    <div class="flex items-center gap-3 mb-5">
+      <span class="w-1.5 h-7 bg-gold rounded-full"></span>
+      <h2 class="text-2xl font-bold text-gold">كلمتي</h2>
+    </div>
+
+    <div class="bg-navy-card/80 border border-gold/25 rounded-2xl p-6 sm:p-8 leading-loose text-gray-100 space-y-4 text-right">
+      <p>
+        إن قرار ترشحي لم يكن صدفة، أو مجرد رغبة في مزاحمة أصدقائي المترشحين، بل هو بداية محطة سياسية في مسيرتي، وخطوة كبيرة نحو طموح أكبر في تمثيل سكان بلديتي خاصة، وولايتي عامة.
+      </p>
+      <p>
+        من خلال خبرتي اليومية مع سكان بلديتي في مجال عملي، ونشاطي في الوسط الجامعي وداخل التنظيمات الطلابية، تراكمت خبراتي وقدراتي على رصد المشاكل والأزمات ونقلها إلى الجهات المعنية، وكذا المساهمة في حلها وتقديم الاقتراحات والحلول.
+      </p>
+      <p>
+        ومن هذا المنطلق، أرى أن المجلس الأعلى للشباب هو المكان المناسب لتعزيز سبل التعاون بين الشباب، وتطوير أفكارهم واقتراحاتهم، وربطهم بمؤسسات الدولة.
+      </p>
+      <p>
+        لا أعد أحداً بما يتجاوز صلاحيات ومهام هذا المجلس بصفة تنفيذية، وإنما بصفته الاستشارية؛ وعليه أضع ترشحي أمامكم انطلاقاً من قناعتي وقدرتي على الاستماع إلى انشغالاتكم وإيصالها بأفضل طريقة ممكنة.
+      </p>
+      <p>
+        رسالتي إلى كل الشباب: إن صوتكم ومبادرتكم في اختيار ممثلكم واجب على كل واحد منكم. وعليه، فإن من يرى أنني أهل لتمثيلكم، أدعوه للوقوف بجانبي ودعمي من قريب أو بعيد.
+      </p>
+      <div class="pt-4 border-t border-white/10 text-gold font-bold">
+        <p>بورغدة براهيم</p>
+        <p class="text-sm text-gray-300 font-normal">مترشح لعضوية المجلس الأعلى للشباب — ولاية تيارت، بلدية ملاكو</p>
       </div>
     </div>
   </section>
 
-  <!-- القسم 4: التسجيل -->
-  <section id="register" class="py-14 px-4 bg-navy-dark border-t border-gold/20">
-    <div class="max-w-4xl mx-auto">
-      <div class="flex items-center gap-3 mb-6">
-        <span class="h-8 w-1.5 rounded-full bg-gold"></span>
-        <h2 class="text-2xl sm:text-3xl font-black text-gold-light">التسجيل</h2>
+  <!-- قسم سيرتي -->
+  <section id="sirati" class="max-w-4xl mx-auto px-4 py-8">
+    <div class="flex items-center gap-3 mb-5">
+      <span class="w-1.5 h-7 bg-gold rounded-full"></span>
+      <h2 class="text-2xl font-bold text-gold">سيرتي</h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-5">
+      <div class="bg-navy-card/70 border border-white/10 rounded-2xl p-6 space-y-3">
+        <h3 class="text-lg font-bold text-gold">المسار الدراسي والأكاديمي</h3>
+        <ul class="list-disc list-inside space-y-2 text-gray-200 text-sm">
+          <li>متحصل على شهادة البكالوريا في الآداب والفلسفة</li>
+          <li>شهادة ليسانس في القانون الخاص — جامعة ابن خلدون تيارت</li>
+          <li>الإعداد لمذكرة ماستر في قانون الأعمال</li>
+        </ul>
       </div>
-      <div class="rounded-3xl border border-gold/40 bg-navy/80 p-6 sm:p-8 space-y-5 text-center">
-        <p class="text-xl sm:text-2xl font-black text-white">23 جانفي 2027 يوم التصويت</p>
-        <p class="text-sm sm:text-base font-bold text-slate-200">
-          لا يمكن التصويت إلا من خلال التسجيل في الموقع الذي ينتهي يوم 04 جانفي 2027
-        </p>
-        <a
-          href="https://sso.dzds.dz"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="block w-full rounded-2xl bg-yellow-400 px-6 py-4 text-base sm:text-lg font-black text-navy-dark shadow-lg hover:bg-yellow-300 transition"
-        >
-          التسجيل في المنصة الرسمية
-        </a>
+
+      <div class="bg-navy-card/70 border border-white/10 rounded-2xl p-6 space-y-3">
+        <h3 class="text-lg font-bold text-gold">المسار الطلابي والميداني</h3>
+        <ul class="list-disc list-inside space-y-2 text-gray-200 text-sm">
+          <li>نشاط مستمر في الوسط الجامعي والتنظيمات الطلابية</li>
+          <li>خبرة يومية في متابعة انشغالات المواطنين في بلدية ملاكو</li>
+          <li>صياغة مقترحات وحلول استشارية ورفعها للجهات المعنية</li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <!-- القسم 5: المواعيد -->
-  <section id="dates" class="py-14 px-4 bg-navy/60 border-t border-gold/20">
-    <div class="max-w-4xl mx-auto">
-      <div class="flex items-center gap-3 mb-6">
-        <span class="h-8 w-1.5 rounded-full bg-gold"></span>
-        <h2 class="text-2xl sm:text-3xl font-black text-gold-light">المواعيد</h2>
+  <!-- قسم البرنامج -->
+  <section id="program" class="max-w-4xl mx-auto px-4 py-8">
+    <div class="flex items-center gap-3 mb-5">
+      <span class="w-1.5 h-7 bg-gold rounded-full"></span>
+      <h2 class="text-2xl font-bold text-gold">البرنامج الاستشاري</h2>
+    </div>
+
+    <div class="grid sm:grid-cols-3 gap-4">
+      <div class="bg-navy-card/70 border border-white/10 rounded-2xl p-5">
+        <h3 class="font-bold text-gold mb-2">الإنصات والتمثيل</h3>
+        <p class="text-sm text-gray-300 leading-relaxed">نقل انشغالات شباب ملاكو وتيارت بصدق وموضوعية إلى أطر المجلس.</p>
       </div>
-      <div class="space-y-3">
-        <div class="rounded-2xl border border-gold/30 bg-navy-dark p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
-          <span class="font-extrabold text-white">تاريخ التسجيل الأولي وموعد غلقه</span>
-          <span class="text-sm font-bold text-gold-light">يُغلق يوم 04 جانفي 2027</span>
-        </div>
-        <div class="rounded-2xl border border-gold/30 bg-navy-dark p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
-          <span class="font-extrabold text-white">موعد إعلان الترشح في المنصة</span>
-          <span class="text-sm font-bold text-gold-light">حسب الجدول الرسمي للمنصة</span>
-        </div>
-        <div class="rounded-2xl border border-gold/30 bg-navy-dark p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
-          <span class="font-extrabold text-white">موعد التصويت</span>
-          <span class="text-sm font-bold text-gold-light">23 جانفي 2027</span>
-        </div>
-        <div class="rounded-2xl border border-gold/30 bg-navy-dark p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
-          <span class="font-extrabold text-white">موعد ندوات شباب الولاية</span>
-          <span class="text-sm font-bold text-gold-light">يُعلن عنها تباعاً عبر المنصة</span>
-        </div>
+      <div class="bg-navy-card/70 border border-white/10 rounded-2xl p-5">
+        <h3 class="font-bold text-gold mb-2">المبادرات والجامعة</h3>
+        <p class="text-sm text-gray-300 leading-relaxed">تعزيز جسور التعاون بين الطلبة والمؤسسات لدعم المشاريع والأفكار.</p>
+      </div>
+      <div class="bg-navy-card/70 border border-white/10 rounded-2xl p-5">
+        <h3 class="font-bold text-gold mb-2">الشفافية والواقعية</h3>
+        <p class="text-sm text-gray-300 leading-relaxed">الالتزام بالصلاحيات الاستشارية للمجلس دون وعود تنفيذية خارج إطاره.</p>
       </div>
     </div>
   </section>
 
-  <!-- القسم 6: استمارة الدعم -->
-  <section id="support" class="py-14 px-4 bg-navy-dark border-t border-gold/20">
-    <div class="max-w-3xl mx-auto">
-      <div class="flex items-center gap-3 mb-6">
-        <span class="h-8 w-1.5 rounded-full bg-gold"></span>
-        <h2 class="text-2xl sm:text-3xl font-black text-gold-light">ادعمني</h2>
-      </div>
-      <form onsubmit="handleSupport(event)" class="rounded-3xl border border-gold/30 bg-navy/80 p-6 space-y-4">
-        <div>
-          <label class="block text-sm font-bold mb-1 text-gold-light">الاسم الكامل</label>
-          <input type="text" required placeholder="أدخل اسمك الكامل" class="w-full rounded-xl bg-navy-dark border border-gold/30 px-4 py-3 text-sm text-white focus:outline-none focus:border-gold" />
-        </div>
-        <div>
-          <label class="block text-sm font-bold mb-1 text-gold-light">البلدية / الحي</label>
-          <input type="text" required placeholder="مثال: ملاكو، تيارت" class="w-full rounded-xl bg-navy-dark border border-gold/30 px-4 py-3 text-sm text-white focus:outline-none focus:border-gold" />
-        </div>
-        <div>
-          <label class="block text-sm font-bold mb-1 text-gold-light">رسالة أو مقترح</label>
-          <textarea rows="3" placeholder="شاركنا رأيك أو انشغالك..." class="w-full rounded-xl bg-navy-dark border border-gold/30 px-4 py-3 text-sm text-white focus:outline-none focus:border-gold"></textarea>
-        </div>
-        <button type="submit" class="w-full rounded-xl bg-gold py-3.5 text-base font-black text-navy-dark hover:bg-gold-light transition">
-          إرسال الدعم
-        </button>
-        <p id="supportMsg" class="hidden text-center text-sm font-bold text-emerald-300">
-          تم تسجيل دعمك بنجاح، شكراً لثقتك!
-        </p>
-      </form>
+  <!-- قسم الدعم -->
+  <section id="support" class="max-w-4xl mx-auto px-4 pt-8 pb-16">
+    <div class="bg-navy border border-gold/30 rounded-2xl p-6 sm:p-8 text-center space-y-4">
+      <h2 class="text-2xl font-bold text-gold">ادعم المسار</h2>
+      <p class="text-gray-300 text-sm sm:text-base max-w-xl mx-auto">
+        إذا كنت ترى أنني أهل لتمثيل شباب بلديتنا وولايتنا، شارك المنصة وتابع المستجدات أولاً بأول.
+      </p>
+      <button
+        type="button"
+        onclick="navigator.clipboard?.writeText(window.location.href); alert('تم نسخ رابط المنصة بنجاح');"
+        class="px-6 py-2.5 rounded-xl bg-gold text-navy-dark font-extrabold hover:bg-gold-light transition"
+      >
+        نسخ رابط المنصة للمشاركة
+      </button>
     </div>
   </section>
 
   <!-- زر العودة للأعلى -->
-  <a href="#" aria-label="العودة للأعلى" class="fixed bottom-5 left-5 z-40 w-12 h-12 rounded-full bg-gold text-navy-dark font-black flex items-center justify-center shadow-xl hover:bg-gold-light transition">
+  <a
+    href="#"
+    aria-label="العودة للأعلى"
+    class="fixed bottom-5 left-5 w-11 h-11 rounded-full bg-gold text-navy-dark font-extrabold flex items-center justify-center shadow-lg hover:bg-gold-light transition"
+  >
     ↑
   </a>
 
-  <script>
-    function previewPhoto(event) {
-      const file = event.target.files && event.target.files[0];
-      if (!file) return;
-      const img = document.getElementById('candidatePhoto');
-      const fallback = document.getElementById('photoFallback');
-      img.src = URL.createObjectURL(file);
-      img.style.display = 'block';
-      fallback.classList.add('hidden');
-    }
-
-    function handleSupport(event) {
-      event.preventDefault();
-      document.getElementById('supportMsg').classList.remove('hidden');
-      event.target.reset();
-    }
-  </script>
 </body>
 </html>
