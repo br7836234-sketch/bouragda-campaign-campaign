@@ -33,6 +33,8 @@
   <style>
     html { scroll-behavior: smooth; }
     body { font-family: 'Cairo', sans-serif; }
+    details summary::-webkit-details-marker { display: none; }
+    details[open] .faq-arrow { transform: rotate(180deg); }
   </style>
 </head>
 <body class="bg-navy-dark text-gray-100 min-h-screen">
@@ -55,6 +57,8 @@
         <a href="#kalimati" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-gold hover:text-navy-dark transition">كلمتي</a>
         <a href="#sirati" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-gold hover:text-navy-dark transition">سيرتي</a>
         <a href="#program" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-gold hover:text-navy-dark transition">البرنامج</a>
+        <a href="#dates" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-gold hover:text-navy-dark transition">المواعيد</a>
+        <a href="#faq" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-gold hover:text-navy-dark transition">الأسئلة</a>
         <a href="#support" class="px-3 py-1.5 rounded-full bg-gold text-navy-dark font-bold hover:bg-gold-light transition">ادعمني</a>
       </nav>
     </div>
@@ -82,7 +86,7 @@
         </span>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-white">بورغدة براهيم</h2>
         <p class="text-gray-300 text-base leading-relaxed">
-          مترشح لعضوية المجلس الأعلى للشباب عن ولاية تيارت — بلدية ملاكو. صوت شاب ينقل انشغالات الميدان والجامعة بمسؤولية وواقعية.
+          مترشح لعضوية المجلس الأعلى للشباب عن ولاية تيارت
         </p>
         <div class="flex flex-wrap justify-center md:justify-start gap-3 pt-2">
           <a href="#kalimati" class="px-5 py-2.5 rounded-xl border border-gold text-gold font-bold hover:bg-gold/10 transition">
@@ -146,7 +150,7 @@
       <div class="bg-navy-card/70 border border-white/10 rounded-2xl p-6 space-y-3">
         <h3 class="text-lg font-bold text-gold">المسار الطلابي والميداني</h3>
         <ul class="list-disc list-inside space-y-2 text-gray-200 text-sm">
-          <li>نشاط مستمر في الوسط الجامعي والتنظيمات الطلابية</li>
+          <li>مناضل في عدة تنظيمات طلابية وعضو المنظمة الوطنية للتضامن الطلابي في الموسم الحالي</li>
           <li>خبرة يومية في متابعة انشغالات المواطنين في بلدية ملاكو</li>
           <li>صياغة مقترحات وحلول استشارية ورفعها للجهات المعنية</li>
         </ul>
@@ -161,7 +165,7 @@
       <h2 class="text-2xl font-bold text-gold">البرنامج الاستشاري</h2>
     </div>
 
-    <div class="grid sm:grid-cols-3 gap-4">
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
       <div class="bg-navy-card/70 border border-white/10 rounded-2xl p-5">
         <h3 class="font-bold text-gold mb-2">الإنصات والتمثيل</h3>
         <p class="text-sm text-gray-300 leading-relaxed">نقل انشغالات شباب ملاكو وتيارت بصدق وموضوعية إلى أطر المجلس.</p>
@@ -174,6 +178,119 @@
         <h3 class="font-bold text-gold mb-2">الشفافية والواقعية</h3>
         <p class="text-sm text-gray-300 leading-relaxed">الالتزام بالصلاحيات الاستشارية للمجلس دون وعود تنفيذية خارج إطاره.</p>
       </div>
+      <div class="bg-navy-card/70 border border-white/10 rounded-2xl p-5">
+        <h3 class="font-bold text-gold mb-2">التشغيل والمقاولاتية</h3>
+        <p class="text-sm text-gray-300 leading-relaxed">اقتراح آليات عملية لمرافقة حاملي المشاريع وربط المهارات بسوق العمل.</p>
+      </div>
+      <div class="bg-navy-card/70 border border-white/10 rounded-2xl p-5">
+        <h3 class="font-bold text-gold mb-2">الرقمنة والمعلومة</h3>
+        <p class="text-sm text-gray-300 leading-relaxed">تشجيع المبادرات الرقمية وتسهيل وصول الشباب إلى البرامج والفرص العمومية.</p>
+      </div>
+      <div class="bg-navy-card/70 border border-white/10 rounded-2xl p-5">
+        <h3 class="font-bold text-gold mb-2">الوعي القانوني والمواطنة</h3>
+        <p class="text-sm text-gray-300 leading-relaxed">نشر ثقافة العمل الجمعوي وحماية المبادرات والابتكار في أوساط الشباب.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم المواعيد -->
+  <section id="dates" class="max-w-4xl mx-auto px-4 py-8">
+    <div class="flex items-center gap-3 mb-5">
+      <span class="w-1.5 h-7 bg-gold rounded-full"></span>
+      <h2 class="text-2xl font-bold text-gold">المواعيد</h2>
+    </div>
+
+    <div class="grid sm:grid-cols-2 gap-4">
+      <div class="bg-navy-card/70 border border-gold/25 rounded-2xl p-5 flex items-center justify-between gap-4">
+        <div>
+          <h3 class="font-bold text-white">التسجيلات المشتركة في ندوة البليدة</h3>
+          <p class="text-xs text-gray-300 mt-1">الفترة المحددة للتسجيل</p>
+        </div>
+        <span class="px-3 py-1.5 rounded-xl bg-gold/15 border border-gold/40 text-gold text-xs sm:text-sm font-bold whitespace-nowrap">
+          22 ديسمبر – 4 جانفي 2027
+        </span>
+      </div>
+
+      <div class="bg-navy-card/70 border border-white/10 rounded-2xl p-5 flex items-center justify-between gap-4">
+        <div>
+          <h3 class="font-bold text-white">إيداع ملفات الترشح</h3>
+          <p class="text-xs text-gray-300 mt-1">يُحدَّد حسب الإعلان الرسمي</p>
+        </div>
+        <span class="px-3 py-1.5 rounded-xl bg-white/10 text-gold text-xs sm:text-sm font-bold whitespace-nowrap">
+          يُحدّد لاحقاً
+        </span>
+      </div>
+
+      <div class="bg-navy-card/70 border border-gold/25 rounded-2xl p-5 flex items-center justify-between gap-4">
+        <div>
+          <h3 class="font-bold text-white">ندوة شباب البلدية</h3>
+          <p class="text-xs text-gray-300 mt-1">بلدية ملاكو</p>
+        </div>
+        <span class="px-3 py-1.5 rounded-xl bg-gold/15 border border-gold/40 text-gold text-xs sm:text-sm font-bold whitespace-nowrap">
+          23 جانفي 2027
+        </span>
+      </div>
+
+      <div class="bg-navy-card/70 border border-gold/25 rounded-2xl p-5 flex items-center justify-between gap-4">
+        <div>
+          <h3 class="font-bold text-white">ندوة شباب الولاية</h3>
+          <p class="text-xs text-gray-300 mt-1">ولاية تيارت</p>
+        </div>
+        <span class="px-3 py-1.5 rounded-xl bg-gold/15 border border-gold/40 text-gold text-xs sm:text-sm font-bold whitespace-nowrap">
+          6 فيفري 2027
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- قسم الأسئلة الشائعة -->
+  <section id="faq" class="max-w-4xl mx-auto px-4 py-8">
+    <div class="flex items-center gap-3 mb-5">
+      <span class="w-1.5 h-7 bg-gold rounded-full"></span>
+      <h2 class="text-2xl font-bold text-gold">أسئلة شائعة</h2>
+    </div>
+
+    <div class="space-y-3">
+      <details class="bg-navy-card/70 border border-gold/25 rounded-2xl overflow-hidden group">
+        <summary class="p-5 flex items-center justify-between gap-4 cursor-pointer list-none font-bold text-white hover:text-gold transition">
+          <span>ما هو المجلس الأعلى للشباب؟</span>
+          <span class="faq-arrow text-gold text-sm transition-transform duration-200">▼</span>
+        </summary>
+        <div class="px-5 pb-5 pt-1 text-sm text-gray-300 leading-relaxed border-t border-white/10">
+          هو هيئة استشارية لدى رئيس الجمهورية تقدم اقتراحات وتوصيات وتنقل انشغالات الشباب.
+        </div>
+      </details>
+
+      <details class="bg-navy-card/70 border border-white/10 rounded-2xl overflow-hidden group">
+        <summary class="p-5 flex items-center justify-between gap-4 cursor-pointer list-none font-bold text-white hover:text-gold transition">
+          <span>مدة العهدة الانتخابية</span>
+          <span class="faq-arrow text-gold text-sm transition-transform duration-200">▼</span>
+        </summary>
+        <div class="px-5 pb-5 pt-1 text-sm text-gray-300 leading-relaxed border-t border-white/10">
+          أربع سنوات غير قابلة للتجديد.
+        </div>
+      </details>
+
+      <details class="bg-navy-card/70 border border-white/10 rounded-2xl overflow-hidden group">
+        <summary class="p-5 flex items-center justify-between gap-4 cursor-pointer list-none font-bold text-white hover:text-gold transition">
+          <span>كيفية الانتخاب</span>
+          <span class="faq-arrow text-gold text-sm transition-transform duration-200">▼</span>
+        </summary>
+        <div class="px-5 pb-5 pt-1 text-sm text-gray-300 leading-relaxed border-t border-white/10">
+          التسجيل في الموقع أولاً، ثم الانتخاب حضورياً في دار الشباب.
+        </div>
+      </details>
+
+      <details class="bg-navy-card/70 border border-white/10 rounded-2xl overflow-hidden group">
+        <summary class="p-5 flex items-center justify-between gap-4 cursor-pointer list-none font-bold text-white hover:text-gold transition">
+          <span>كيف أتصل بك؟</span>
+          <span class="faq-arrow text-gold text-sm transition-transform duration-200">▼</span>
+        </summary>
+        <div class="px-5 pb-5 pt-1 text-sm text-gray-300 leading-relaxed border-t border-white/10">
+          يمكنك التواصل معي مباشرة عبر رقم الهاتف:
+          <a href="tel:0784762064" dir="ltr" class="inline-block mr-1 text-gold font-bold hover:underline">0784762064</a>
+        </div>
+      </details>
     </div>
   </section>
 
